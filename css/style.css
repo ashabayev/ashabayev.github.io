@@ -392,3 +392,12 @@ footer h2 { font-size: .9rem; font-weight: 400; margin: 0; font-family: 'Inter',
 }
 .model-gallery img { width: 100%; border-radius: 12px; background: #000; }
 @media (max-width: 600px) { .model-gallery { grid-template-columns: 1fr; } }
+
+.project-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    background: #000;
+}

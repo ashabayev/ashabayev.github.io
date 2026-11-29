@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <script src="jquery-3.4.1.min.js"></script>
+    <title>Personal Website • Anna Shabayev</title>
+</head>
+
+<body>
+    <div id="nav-placeholder"></div>
+    <script>
+        $(function () {
+            $("#nav-placeholder").load("nav.html");
+        });
+    </script>
+
+    <div id="main">
+        <div class="blogHeader">
+            <h1>Game-like Personal Website</h1>
+            <p><a href="https://annanomaly.neocities.org/" target="_blank">annanomaly.neocities.org</a></p>
+        </div>
+
+        <div class="card">
+            <video class="project-video" controls muted playsinline preload="metadata" poster="images/annanomaly-site.jpg">
+                <source src="videos/annanomaly-site.mp4" type="video/mp4">
+            </video>
+            <p>I designed and built a playful, game-like personal website. I developed it with Claude as an AI coding
+                partner; the design, art and writing are my own. I built it to share joyful surprising moments, and to
+                play with AI and XR interactions.</p>
+            <p>The homepage is a 3D map you explore to reach each page. It works on desktop, on phones, and in VR and
+                AR. Hand tracking in an XR headset opens a menu and lets you grab the birds flying around the scene,
+                make a gun shape with your hands to shoot paint, and make a flat palm shape to have rain fall from it.
+                Visitors can use a set of Okami-inspired brush tools to paint, slash and set off cherry bombs on both the
+                3D scenes and the regular pages. The site also has a blog, a gallery of my art, a tea room guestbook
+                with virtual pets, and site search. A hidden boss fight turns the blog's windows into a walking T-Rex
+                that you defeat with those same tools.</p>
+            <p>You can view the website in your browser <a href="https://annanomaly.neocities.org/" target="_blank">here</a>.</p>
+
+            <div class=links>
+                <h3><b>Links</b></h3>
+                <a href="https://annanomaly.neocities.org/" target="_blank">Visit the website</a>
+            </div>
+        </div>
+    </div>
+</body>
+
+<footer>
+    <div>
+        <a href="https://www.linkedin.com/in/anna-shabayev-90371a136/" target="_blank" class="fa fa-linkedin" aria-label="LinkedIn"></a>
+    </div>
+    <div>
+        <h2>&copy; 2026 Anna Shabayev</h2>
+    </div>
+</footer>
+
+</html>
